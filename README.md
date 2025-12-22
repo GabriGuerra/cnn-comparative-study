@@ -2,67 +2,71 @@
 
 ## Overview / Visão Geral
 
-This project evaluates, analyzes, and compares three different Convolutional Neural Network (CNN) architectures for image classification. The goal is to better understand CNN behavior and performance through practical implementation and experimentation.
+This project presents a comparative study of three different Convolutional Neural Network (CNN) architectures applied to image classification using the MNIST dataset. The goal is to analyze their performance, architecture, and training details, highlighting pros and cons of each.
 
-Este projeto avalia, analisa e compara três diferentes arquiteturas de Redes Neurais Convolucionais (CNN) para classificação de imagens. O objetivo é compreender melhor o comportamento e desempenho das CNNs por meio de implementação prática e experimentação.
-
----
-
-## Contents / Conteúdo
-
-- `cnn_comparacao.py` — Main script to run training and evaluation of CNN models. / Script principal para treinar e avaliar os modelos CNN.  
-- `modelos.py` — Definitions of the CNN architectures used in the study. / Definições das arquiteturas CNN usadas no estudo.  
-- `utils.py` — Helper functions for data preprocessing and evaluation. / Funções auxiliares para pré-processamento e avaliação.  
-- `Relatorio_CNN_Comparativo.pdf` — Technical report comparing the CNN architectures. / Relatório técnico comparando as arquiteturas CNN.  
-- `requirements.txt` — Project dependencies. / Dependências do projeto.
+Este projeto apresenta um estudo comparativo de três arquiteturas diferentes de Redes Neurais Convolucionais (CNNs) aplicadas na classificação de imagens usando o dataset MNIST. O objetivo é analisar o desempenho, arquitetura e detalhes de treinamento, destacando prós e contras de cada uma.
 
 ---
 
-## CNN Architectures / Arquiteturas CNN
+## Technologies Used / Tecnologias Utilizadas
 
-- Simple CNN (3 convolutional layers)  
-- Medium CNN (deeper with dropout and batch normalization)  
-- Complex CNN (more convolutional blocks for higher representational power)  
+- **Python 3.10+** — Main programming language / Linguagem principal de programação  
+- **TensorFlow 2.x / Keras** — Deep Learning framework used for building and training CNN models / Framework de Deep Learning usado para construir e treinar as CNNs  
+- **NumPy** — Numerical computing and data manipulation / Computação numérica e manipulação de dados  
+- **scikit-learn** — Metrics and data splitting / Métricas e divisão de dados  
+- **Matplotlib** — Visualization of results / Visualização dos resultados  
+- **Git** — Version control and project management / Controle de versão e gerenciamento do projeto
 
 ---
 
-## Installation / Instalação
+## Project Structure / Estrutura do Projeto
 
-Make sure you have Python 3.8+ and [pip](https://pip.pypa.io/en/stable/) installed.
+- `cnn_comparacao.py` — Script principal que executa o estudo comparativo / Main script running the comparative study  
+- `modelos.py` — Implementação das arquiteturas CNN / CNN architectures implementation  
+- `utils.py` — Funções auxiliares para manipulação de dados e avaliação / Helper functions for data processing and evaluation  
+- `requirements.txt` — Dependências do projeto / Project dependencies  
+- `Relatorio_CNN_Comparativo.pdf` — Relatório técnico detalhado / Detailed technical report  
 
-Certifique-se de ter Python 3.8+ e o [pip](https://pip.pypa.io/en/stable/) instalados.
+---
+---
 
-```bash
+## How to Run / Como Executar
+
+1. Clone the repository / Clone o repositório  
+2. Create and activate a virtual environment / Crie e ative um ambiente virtual  
+3. Install dependencies:  
 pip install -r requirements.txt
 
-Usage / Uso
-
-Run the main script to train and evaluate the models on the Fashion MNIST dataset:
-
-Execute o script principal para treinar e avaliar os modelos no dataset Fashion MNIST:
-
+css
+Copiar código
+4. Run the main script:  
 python cnn_comparacao.py
 
-Results / Resultados
+yaml
+Copiar código
 
-The script outputs accuracy and detailed classification reports for each CNN architecture tested.
+---
 
- script apresenta acurácia e relatórios detalhados de classificação para cada arquitetura CNN testada.
+## Results / Resultados
 
-About / Sobre
+The project trains and evaluates three CNN models with increasing complexity. Metrics such as accuracy, precision, recall, and F1-score are reported and compared.
 
-This work was developed as part of the course Neural Networks and Deep Learning at the Federal Technological University of Paraná (UTFPR).
+O projeto treina e avalia três modelos CNN com complexidade crescente. Métricas como acurácia, precisão, recall e F1-score são reportadas e comparadas.
 
-Este trabalho foi desenvolvido para a disciplina Redes Neurais e Deep Learning da Universidade Tecnológica Federal do Paraná (UTFPR).
+---
 
-Contact / Contato
+## About / Sobre
 
-For questions or collaborations, please reach out via GitHub issues or email.
+Course: Neural Networks and Deep Learning  
+University: Universidade Tecnológica Federal do Paraná (UTFPR)  
 
-Para dúvidas ou colaborações, entre em contato via issues do GitHub ou email.
+---
 
+Feel free to explore, contribute or adapt for your own projects.
 
+Sinta-se à vontade para explorar, contribuir ou adaptar para seus próprios projetos.
 
+---
 
-
-```
+**Author:** Gabriel G.  
+**Date:** December 2025
