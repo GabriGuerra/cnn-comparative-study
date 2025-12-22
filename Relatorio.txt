@@ -1,0 +1,32 @@
+Relatório Comparativo de Arquiteturas CNN
+1. Objetivo da Atividade
+
+Esta atividade tem como objetivo avaliar, analisar e comparar três diferentes arquiteturas de Redes Neurais Convolucionais (CNNs) usadas para classificação de imagens. Além disso, visa compreender melhor o comportamento e desempenho desses algoritmos.
+
+2. Arquiteturas Avaliadas
+
+Foram escolhidas três arquiteturas distintas:
+
+CNN Simples: Rede básica com poucas camadas convolucionais e pooling.
+
+CNN Média: Arquitetura intermediária, com mais camadas e filtros, buscando maior capacidade de representação.
+
+CNN Complexa: Rede profunda com várias camadas convolucionais, pooling, dropout e normalização, visando máxima performance.
+
+3. Análise Comparativa
+Característica	CNN Simples	CNN Média	CNN Complexa
+Tarefa	Classificação de imagens	Classificação de imagens	Classificação de imagens
+Dataset	MNIST (imagens de dígitos)	MNIST	MNIST
+Arquitetura	2 camadas Conv + MaxPooling	3 camadas Conv + Dropout	5 camadas Conv + Dropout + BatchNorm
+Algoritmo Treinamento	Adam optimizer	Adam optimizer	Adam optimizer
+Métricas de Avaliação	Acurácia, Precision, Recall, F1	Acurácia, Precision, Recall, F1	Acurácia, Precision, Recall, F1
+Ferramenta	Keras + TensorFlow	Keras + TensorFlow	Keras + TensorFlow
+Prós	Simples, rápido para treinar	Equilíbrio entre complexidade e desempenho	Alta capacidade de generalização
+Contras	Baixa capacidade para padrões complexos	Maior custo computacional	Treinamento mais lento e mais dados necessários
+4. Conclusão
+
+As CNNs mostraram-se muito eficientes para tarefas de reconhecimento de padrões em imagens.
+ A arquitetura simples pode ser suficiente para problemas básicos, mas para dados mais complexos,
+ redes mais profundas trazem melhor desempenho. Entretanto, o aumento da complexidade traz desafios
+ como maior custo computacional e necessidade de maior volume de dados para evitar overfitting.
+ Dessa forma, a escolha da arquitetura deve equilibrar a complexidade do problema, os recursos disponíveis e a precisão desejada.
