@@ -66,7 +66,8 @@ Feel free to explore, contribute or adapt for your own projects.
 
 Sinta-se à vontade para explorar, contribuir ou adaptar para seus próprios projetos.
 
+
+Co-authored-by: Gabriel Guerra <gb.guerra@users.noreply.github.com>
 ---
 
-**Author:** Gabriel G.  
-**Date:** December 2025
+
